@@ -2,7 +2,7 @@
   "name": "real-estate-application",
   "display_name": "Real Estate Application",
   "description": "Real estate panels, dashboards, onboarding, integration settings, and database bootstrap.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "category": "product",
   "provider": "Liberu\\RealEstate\\Application\\RealEstateApplicationServiceProvider",
   "requires": {

@@ -3,7 +3,7 @@
   "name": "real-estate-onthemarket-filament",
   "display_name": "Real Estate OnTheMarket Filament",
   "description": "Independent Filament resource for OnTheMarket synchronization.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "presentation",
   "provider": "Liberu\\RealEstate\\OnTheMarketFilament\\OnTheMarketFilamentServiceProvider",
   "requires": {

@@ -3,7 +3,7 @@
   "name": "real-estate-portals-reporting-filament",
   "display_name": "Real Estate Portals and Reporting Filament",
   "description": "Filament resource for team-scoped portal reports.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "presentation",
   "provider": "Liberu\\RealEstate\\PortalsReportingFilament\\PortalsReportingFilamentServiceProvider",
   "requires": {
