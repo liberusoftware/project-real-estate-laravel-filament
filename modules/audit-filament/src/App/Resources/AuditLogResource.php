@@ -18,7 +18,7 @@ use Liberu\CRM\Core\Models\AuditLog;
 use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ListAuditLogs;
 use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ViewAuditLog;
 use Liberu\Foundation\ImportExportFilament\Exports\AuditLogExporter;
-use Liberu\Foundation\Organizations\Filament\App\Resources\TeamRoleLogResource;
+use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamRoleLogResource;
 
 /**
  * Team-scoped, read-only view of the team's full audit trail. AuditLog is
