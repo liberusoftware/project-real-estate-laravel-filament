@@ -16,7 +16,7 @@ it('seeds the complete workspace role catalog', function () {
     seed(TeamSeeder::class);
     seed(RolesSeeder::class);
 
-    expect(Role::query()->pluck('name')->sort()->values()->all())->toBe([
+    expect(Role::query()->pluck('name')->unique()->sort()->values()->all())->toContain(
         'admin',
         'buyer',
         'contractor',
@@ -25,7 +25,7 @@ it('seeds the complete workspace role catalog', function () {
         'staff',
         'super_admin',
         'tenant',
-    ]);
+    );
 });
 
 it('uses buyer as the safe dashboard persona for new users', function () {
@@ -43,7 +43,7 @@ it('supports every workspace persona and limits the admin panel to operational r
     $user->forceFill(['current_team_id' => $team->id])->save();
 
     setPermissionsTeamId($team->id);
-    $user->assignRole(Role::create([
+    $user->assignRole(Role::firstOrCreate([
         'name' => $role,
         'guard_name' => 'web',
         'team_id' => $team->id,

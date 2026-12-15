@@ -58,10 +58,10 @@ final class ViewingResource extends Resource
                 ]),
             Section::make(__('filament.viewing.sections.details'))
                 ->schema([
-                    Textarea::make('access')->label(__('filament.viewing.fields.access'))->helperText('JSON access instructions.')->columnSpanFull(),
-                    Textarea::make('accompaniment')->label(__('filament.viewing.fields.accompaniment'))->helperText('JSON accompaniment details.')->columnSpanFull(),
-                    Textarea::make('reminders')->label(__('filament.viewing.fields.reminders'))->helperText('JSON reminder settings.')->columnSpanFull(),
-                    Textarea::make('feedback')->label(__('filament.viewing.fields.feedback'))->helperText('JSON feedback.')->columnSpanFull(),
+                    Textarea::make('access')->label(__('filament.viewing.fields.access'))->helperText('JSON access instructions.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
+                    Textarea::make('accompaniment')->label(__('filament.viewing.fields.accompaniment'))->helperText('JSON accompaniment details.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
+                    Textarea::make('reminders')->label(__('filament.viewing.fields.reminders'))->helperText('JSON reminder settings.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
+                    Textarea::make('feedback')->label(__('filament.viewing.fields.feedback'))->helperText('JSON feedback.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
                 ]),
         ]);
     }

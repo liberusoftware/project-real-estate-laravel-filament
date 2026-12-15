@@ -11,7 +11,7 @@ it('loads every registered admin panel resource index and create page without a 
     $owner->forceFill(['current_team_id' => $team->id])->save();
 
     setPermissionsTeamId($team->id);
-    $owner->assignRole(Role::create(['name' => 'super_admin', 'guard_name' => 'web']));
+    $owner->assignRole(Role::firstOrCreate(['name' => 'super_admin', 'guard_name' => 'web', 'team_id' => $team->id]));
     Gate::before(fn ($user) => $user->hasRole('super_admin') ? true : null);
 
     $this->actingAs($owner);
@@ -59,7 +59,7 @@ it('loads every /app-registered resource for a sales_agent — the developer/age
     $agent->forceFill(['current_team_id' => $team->id])->save();
 
     setPermissionsTeamId($team->id);
-    $agent->assignRole(Role::create(['name' => 'sales_agent', 'guard_name' => 'web', 'team_id' => $team->id]));
+    $agent->assignRole(Role::firstOrCreate(['name' => 'sales_agent', 'guard_name' => 'web', 'team_id' => $team->id]));
 
     $this->actingAs($agent);
 

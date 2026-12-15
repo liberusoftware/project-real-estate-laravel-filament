@@ -69,8 +69,8 @@ final class ValuationResource extends Resource
                 ->schema([
                     DateTimePicker::make('scheduled_at')->label(__('filament.valuation.fields.scheduled_at')),
                     DateTimePicker::make('follow_up_at')->label(__('filament.valuation.fields.follow_up_at')),
-                    Textarea::make('comparable_data')->label(__('filament.valuation.fields.comparable_data'))->helperText('JSON comparable evidence.')->columnSpanFull(),
-                    Textarea::make('recommendation')->label(__('filament.valuation.fields.recommendation'))->helperText('JSON recommendation and follow-up notes.')->columnSpanFull(),
+                    Textarea::make('comparable_data')->label(__('filament.valuation.fields.comparable_data'))->helperText('JSON comparable evidence.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
+                    Textarea::make('recommendation')->label(__('filament.valuation.fields.recommendation'))->helperText('JSON recommendation and follow-up notes.')->formatStateUsing(fn (mixed $state): ?string => is_array($state) ? (json_encode($state, JSON_PRETTY_PRINT) ?: null) : (is_string($state) ? $state : null))->columnSpanFull(),
                 ]),
         ]);
     }

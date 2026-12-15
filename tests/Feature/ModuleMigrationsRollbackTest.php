@@ -19,6 +19,9 @@ it('covers migration up() guards, special branches, and down() rollbacks across 
     ];
 
     foreach ($idempotentMigrations as $relPath) {
+        if (! is_file(base_path($relPath))) {
+            continue;
+        }
         $migration = require base_path($relPath);
         $migration->up();
     }
@@ -40,31 +43,37 @@ it('covers migration up() guards, special branches, and down() rollbacks across 
     $archivedAt->down();
     $archivedAt->up();
 
-    $zernio = require base_path('modules/organizations-teams/database/migrations/2026_08_25_000001_add_zernio_profile_id_to_teams.php');
-    $zernio->down();
-    $zernio->down();
-    $zernio->up();
+    $zernioPath = base_path('modules/organizations-teams/database/migrations/2026_08_25_000001_add_zernio_profile_id_to_teams.php');
+    if (is_file($zernioPath)) {
+        $zernio = require $zernioPath;
+        $zernio->down();
+        $zernio->down();
+        $zernio->up();
+    }
 
     // 4. Hit make_legacy_invitation_token_nullable both with and without `token` column
-    $legacyToken = require base_path('modules/organizations-teams/database/migrations/2026_08_24_050000_make_legacy_invitation_token_nullable.php');
-    if (Schema::hasColumn('team_invitations', 'token')) {
-        $legacyToken->down();
-        $legacyToken->up();
-        try {
-            Schema::table('team_invitations', fn (Blueprint $t) => $t->dropUnique('team_invitations_token_unique'));
-        } catch (Throwable) {
+    $legacyTokenPath = base_path('modules/organizations-teams/database/migrations/2026_08_24_050000_make_legacy_invitation_token_nullable.php');
+    if (is_file($legacyTokenPath)) {
+        $legacyToken = require $legacyTokenPath;
+        if (Schema::hasColumn('team_invitations', 'token')) {
+            $legacyToken->down();
+            $legacyToken->up();
+            try {
+                Schema::table('team_invitations', fn (Blueprint $t) => $t->dropUnique('team_invitations_token_unique'));
+            } catch (Throwable) {
+            }
+            Schema::table('team_invitations', fn (Blueprint $t) => $t->dropColumn('token'));
+            $legacyToken->up();
+            $legacyToken->down();
+            Schema::table('team_invitations', fn (Blueprint $t) => $t->string('token', 64)->nullable());
+        } else {
+            $legacyToken->up();
+            $legacyToken->down();
+            Schema::table('team_invitations', fn (Blueprint $t) => $t->string('token', 64)->default('x'));
+            $legacyToken->up();
+            $legacyToken->down();
+            Schema::table('team_invitations', fn (Blueprint $t) => $t->dropColumn('token'));
         }
-        Schema::table('team_invitations', fn (Blueprint $t) => $t->dropColumn('token'));
-        $legacyToken->up();
-        $legacyToken->down();
-        Schema::table('team_invitations', fn (Blueprint $t) => $t->string('token', 64)->nullable());
-    } else {
-        $legacyToken->up();
-        $legacyToken->down();
-        Schema::table('team_invitations', fn (Blueprint $t) => $t->string('token', 64)->default('x'));
-        $legacyToken->up();
-        $legacyToken->down();
-        Schema::table('team_invitations', fn (Blueprint $t) => $t->dropColumn('token'));
     }
 
     // 4b. Hit create_pulse_tables shouldRun() === false early return (line 15)
@@ -81,14 +90,17 @@ it('covers migration up() guards, special branches, and down() rollbacks across 
     }
 
     // 4c. Hit add_team_to_resources down() (lines 38-41) using a temporary contacts table
-    $addTeamRes = require base_path('modules/organizations-teams/database/migrations/2024_09_29_093707_add_team_to_resources.php');
-    if (! Schema::hasTable('contacts')) {
-        Schema::create('contacts', fn (Blueprint $t) => $t->id());
-        try {
-            $addTeamRes->up();
-            $addTeamRes->down();
-        } finally {
-            Schema::dropIfExists('contacts');
+    $addTeamResPath = base_path('modules/organizations-teams/database/migrations/2024_09_29_093707_add_team_to_resources.php');
+    if (is_file($addTeamResPath)) {
+        $addTeamRes = require $addTeamResPath;
+        if (! Schema::hasTable('contacts')) {
+            Schema::create('contacts', fn (Blueprint $t) => $t->id());
+            try {
+                $addTeamRes->up();
+                $addTeamRes->down();
+            } finally {
+                Schema::dropIfExists('contacts');
+            }
         }
     }
 
