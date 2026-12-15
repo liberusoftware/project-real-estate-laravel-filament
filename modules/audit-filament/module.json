@@ -11,7 +11,8 @@
     "laravel": "^13.0",
     "packages": {
       "liberusoftware/audit": "^1.0",
-      "liberusoftware/import-export-filament": "^1.0"
+      "liberusoftware/import-export-filament": "^1.0",
+      "liberusoftware/organizations-teams": "^1.0"
     }
   },
   "suggests": [],

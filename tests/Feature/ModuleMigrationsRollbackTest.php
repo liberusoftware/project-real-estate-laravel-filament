@@ -109,21 +109,10 @@ it('covers migration up() guards, special branches, and down() rollbacks across 
     $tzMig->down();
     $tzMig->up();
 
-    // 4e. Hit harden_organization_memberships down() (lines 43-48) by dropping sqlite indexes first
+    // 4e. Hit harden_organization_memberships down() and up()
     $hardenOrg = require base_path('modules/organizations-teams/database/migrations/2026_08_01_061000_harden_organization_memberships.php');
     Schema::disableForeignKeyConstraints();
     try {
-        foreach ([
-            ['team_invitations', 'team_invitations_token_hash_unique'],
-            ['team_invitations', 'team_invitations_expires_at_index'],
-            ['team_user', 'team_user_status_index'],
-            ['teams', 'teams_status_index'],
-        ] as [$tbl, $idx]) {
-            try {
-                Schema::table($tbl, fn (Blueprint $t) => $t->dropIndex($idx));
-            } catch (Throwable) {
-            }
-        }
         $hardenOrg->down();
         $hardenOrg->up();
     } finally {

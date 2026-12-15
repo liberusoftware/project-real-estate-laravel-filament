@@ -7,7 +7,8 @@
     "php": "^8.5",
     "filament/filament": "^5.11.0",
     "liberusoftware/audit": "^1.0",
-    "liberusoftware/import-export-filament": "^1.0"
+    "liberusoftware/import-export-filament": "^1.0",
+    "liberusoftware/organizations-teams": "^1.0"
   },
   "autoload": {
     "psr-4": {
