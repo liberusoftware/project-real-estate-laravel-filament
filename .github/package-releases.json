@@ -1217,11 +1217,11 @@
   },
   "liberusoftware/real-estate-valuations-filament": {
     "path": "modules/real-estate-valuations-filament",
-    "reference": "af09c020ccf2a2f915e570ac9f453154cf90d9e0",
+    "reference": "88b9bec88c876d52e5156a11599d633804f4d6ac",
     "repository": "https://github.com/liberusoftware/module-real-estate-valuations-filament",
-    "source_signature": "50888e73f429475992c30b9e0fb6f13925c1eca4aca3c9c18277130d566fefed",
-    "source_tree": "1aff0fe1d3cfb3fd125e2f55b6a027665a51a3ed",
-    "version": "1.0.2"
+    "source_signature": "accc13b2eb37016c7fafb6928c3b4fc2ce372876d6140383fc842ebe6abd77ab",
+    "source_tree": "de7dd6fcc33540f6b3771fbd61def205cb5226e7",
+    "version": "1.0.3"
   },
   "liberusoftware/real-estate-valuations-livewire": {
     "path": "modules/real-estate-valuations-livewire",
@@ -1249,11 +1249,11 @@
   },
   "liberusoftware/real-estate-viewings-filament": {
     "path": "modules/real-estate-viewings-filament",
-    "reference": "0da9a6cd0c8bc80629d209257ca5bcea9e6fc219",
+    "reference": "0f6ade4f1fa790da915665b4eeb274d7a147b607",
     "repository": "https://github.com/liberusoftware/module-real-estate-viewings-filament",
-    "source_signature": "54fd588f5f552a64627780cce38dc9d10ce5e71f078d690e72ba5936f058b9f9",
-    "source_tree": "8279f04ee05f600cf457f59dc536270dda81dae7",
-    "version": "1.0.2"
+    "source_signature": "0d18d2fd03aa145088513b79ae18c187e8ba8673a36d86099aa24789597e9093",
+    "source_tree": "1d466f381ffaa75e082b3b5f791ecc8978e36bd1",
+    "version": "1.0.3"
   },
   "liberusoftware/real-estate-viewings-livewire": {
     "path": "modules/real-estate-viewings-livewire",
