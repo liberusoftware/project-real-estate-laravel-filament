@@ -1,10 +1,13 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Liberu\Foundation\AnalyticsCoreLivewire;
 
 use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
-use Liberu\CRM\SalesWorkspace\Services\ReportingService;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\View as ViewFacade;
 use Livewire\Component;
 
 class ReportCustomizer extends Component
@@ -13,13 +16,28 @@ class ReportCustomizer extends Component
 
     public string $dateRange = 'last-30-days';
 
+    /** @var array<string, mixed> */
     public array $filters = [];
 
-    private ReportingService $reportingService;
+    private ?object $reportingService = null;
 
-    public function boot(ReportingService $reportingService): void
+    public function boot(?object $reportingService = null): void
     {
-        $this->reportingService = $reportingService;
+        if ($reportingService !== null) {
+            $this->reportingService = $reportingService;
+
+            return;
+        }
+
+        $reportingServiceClass = 'Liberu\\CRM\\SalesWorkspace\\Services\\ReportingService';
+
+        if ($this->reportingService === null && (app()->bound($reportingServiceClass) || class_exists($reportingServiceClass))) {
+            $resolved = app($reportingServiceClass);
+
+            if (is_object($resolved)) {
+                $this->reportingService = $resolved;
+            }
+        }
     }
 
     public function updatedReportType(): void
@@ -32,6 +50,9 @@ class ReportCustomizer extends Component
         $this->filters['date_range'] = $this->dateRange;
     }
 
+    /**
+     * @return array<string, mixed>
+     */
     public function generateReport(): array
     {
         return match ($this->reportType) {
@@ -42,9 +63,12 @@ class ReportCustomizer extends Component
         };
     }
 
+    /**
+     * @return array<string, mixed>
+     */
     private function buildContactInteractionsReport(): array
     {
-        $raw = $this->reportingService->getContactInteractionsData($this->filters);
+        $raw = $this->fetchReportData('getContactInteractionsData');
 
         return [
             'type' => 'pie',
@@ -56,9 +80,12 @@ class ReportCustomizer extends Component
         ];
     }
 
+    /**
+     * @return array<string, mixed>
+     */
     private function buildSalesPipelineReport(): array
     {
-        $raw = $this->reportingService->getSalesPipelineData($this->filters);
+        $raw = $this->fetchReportData('getSalesPipelineData');
 
         return [
             'type' => 'bar',
@@ -70,9 +97,12 @@ class ReportCustomizer extends Component
         ];
     }
 
+    /**
+     * @return array<string, mixed>
+     */
     private function buildCustomerEngagementReport(): array
     {
-        $raw = $this->reportingService->getCustomerEngagementData($this->filters);
+        $raw = $this->fetchReportData('getCustomerEngagementData');
 
         return [
             'type' => 'line',
@@ -84,10 +114,27 @@ class ReportCustomizer extends Component
         ];
     }
 
+    /**
+     * @return Collection<int, mixed>
+     */
+    private function fetchReportData(string $method): Collection
+    {
+        if ($this->reportingService === null || ! is_callable([$this->reportingService, $method])) {
+            return new Collection();
+        }
+
+        $raw = $this->reportingService->{$method}($this->filters);
+
+        return $raw instanceof Collection ? $raw : new Collection();
+    }
+
     public function render(): Factory|View
     {
         $data = $this->generateReport();
 
-        return view('livewire.report-customizer', ['data' => $data]);
+        /** @var view-string $view */
+        $view = 'livewire.report-customizer';
+
+        return ViewFacade::make($view, ['data' => $data], []);
     }
 }

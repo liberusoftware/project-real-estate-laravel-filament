@@ -7599,16 +7599,16 @@
         },
         {
             "name": "liberusoftware/analytics-core",
-            "version": "1.9.7",
+            "version": "1.9.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-analytics-core.git",
-                "reference": "3c68f6b1f9e3943c983f89ebbeb0a40a7edf6874"
+                "reference": "3e40afe8e69d0e876fcefa57fbe17e58e7745d77"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core/zipball/3c68f6b1f9e3943c983f89ebbeb0a40a7edf6874",
-                "reference": "3c68f6b1f9e3943c983f89ebbeb0a40a7edf6874",
+                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core/zipball/3e40afe8e69d0e876fcefa57fbe17e58e7745d77",
+                "reference": "3e40afe8e69d0e876fcefa57fbe17e58e7745d77",
                 "shasum": ""
             },
             "require": {
@@ -7640,9 +7640,9 @@
             "description": "Consent-aware provider-neutral analytics event routing and durable delivery evidence.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-analytics-core/issues",
-                "source": "https://github.com/liberusoftware/module-analytics-core/tree/v1.9.7"
+                "source": "https://github.com/liberusoftware/module-analytics-core/tree/v1.9.3"
             },
-            "time": "2026-12-16T18:47:57+00:00"
+            "time": "2026-11-02T16:44:19+00:00"
         },
         {
             "name": "liberusoftware/analytics-core-api",
@@ -7744,16 +7744,16 @@
         },
         {
             "name": "liberusoftware/analytics-core-livewire",
-            "version": "1.0.6",
+            "version": "1.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-analytics-core-livewire.git",
-                "reference": "2c15ded07b73f28c252b8301a57814669e380174"
+                "reference": "8f0070985cb3a3d70e362dae07392263cdcb5cfa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core-livewire/zipball/2c15ded07b73f28c252b8301a57814669e380174",
-                "reference": "2c15ded07b73f28c252b8301a57814669e380174",
+                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core-livewire/zipball/8f0070985cb3a3d70e362dae07392263cdcb5cfa",
+                "reference": "8f0070985cb3a3d70e362dae07392263cdcb5cfa",
                 "shasum": ""
             },
             "require": {
@@ -7786,22 +7786,22 @@
             "description": "Analytics Core livewire presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-analytics-core-livewire/issues",
-                "source": "https://github.com/liberusoftware/module-analytics-core-livewire/tree/v1.0.6"
+                "source": "https://github.com/liberusoftware/module-analytics-core-livewire/tree/v1.0.5"
             },
-            "time": "2026-12-14T12:40:14+00:00"
+            "time": "2026-11-25T13:26:23+00:00"
         },
         {
             "name": "liberusoftware/analytics-google",
-            "version": "1.6.3",
+            "version": "1.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-analytics-google.git",
-                "reference": "6c30fa4de1fa65f029fccbb78d576d888be0fcae"
+                "reference": "b5fbbb1c3fbec17c3f5b070ca109bb3a8b1e7398"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-analytics-google/zipball/6c30fa4de1fa65f029fccbb78d576d888be0fcae",
-                "reference": "6c30fa4de1fa65f029fccbb78d576d888be0fcae",
+                "url": "https://api.github.com/repos/liberusoftware/module-analytics-google/zipball/b5fbbb1c3fbec17c3f5b070ca109bb3a8b1e7398",
+                "reference": "b5fbbb1c3fbec17c3f5b070ca109bb3a8b1e7398",
                 "shasum": ""
             },
             "require": {
@@ -7832,9 +7832,9 @@
             "description": "Consent-aware Google Analytics event mapping adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-analytics-google/issues",
-                "source": "https://github.com/liberusoftware/module-analytics-google/tree/v1.6.3"
+                "source": "https://github.com/liberusoftware/module-analytics-google/tree/v1.6.1"
             },
-            "time": "2026-12-16T03:31:41+00:00"
+            "time": "2026-11-27T07:15:44+00:00"
         },
         {
             "name": "liberusoftware/analytics-google-api",
@@ -7983,16 +7983,16 @@
         },
         {
             "name": "liberusoftware/analytics-meta",
-            "version": "1.5.2",
+            "version": "1.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-analytics-meta.git",
-                "reference": "7af711e84cdd179b0ba93b3e76dda8d6e3db8bc0"
+                "reference": "9dc2a5152e6bbe045d027dacaccc53dbb6d2b446"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-analytics-meta/zipball/7af711e84cdd179b0ba93b3e76dda8d6e3db8bc0",
-                "reference": "7af711e84cdd179b0ba93b3e76dda8d6e3db8bc0",
+                "url": "https://api.github.com/repos/liberusoftware/module-analytics-meta/zipball/9dc2a5152e6bbe045d027dacaccc53dbb6d2b446",
+                "reference": "9dc2a5152e6bbe045d027dacaccc53dbb6d2b446",
                 "shasum": ""
             },
             "require": {
@@ -8023,9 +8023,9 @@
             "description": "Consent-aware Meta server-side event mapping and normalized customer-data adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-analytics-meta/issues",
-                "source": "https://github.com/liberusoftware/module-analytics-meta/tree/v1.5.2"
+                "source": "https://github.com/liberusoftware/module-analytics-meta/tree/v1.5.1"
             },
-            "time": "2026-12-15T15:14:17+00:00"
+            "time": "2026-11-27T07:15:51+00:00"
         },
         {
             "name": "liberusoftware/analytics-meta-api",
@@ -8367,16 +8367,16 @@
         },
         {
             "name": "liberusoftware/application",
-            "version": "1.10.3",
+            "version": "1.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-application.git",
-                "reference": "d82754c3ac270a53468b79463f44510c886404f9"
+                "reference": "78f01f6939d1bfecb821cff960a57ec232bcf62a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-application/zipball/d82754c3ac270a53468b79463f44510c886404f9",
-                "reference": "d82754c3ac270a53468b79463f44510c886404f9",
+                "url": "https://api.github.com/repos/liberusoftware/module-application/zipball/78f01f6939d1bfecb821cff960a57ec232bcf62a",
+                "reference": "78f01f6939d1bfecb821cff960a57ec232bcf62a",
                 "shasum": ""
             },
             "require": {
@@ -8407,9 +8407,9 @@
             "description": "Required application metadata, health, clocks, identifiers, and secure HTTP defaults.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-application/issues",
-                "source": "https://github.com/liberusoftware/module-application/tree/v1.10.3"
+                "source": "https://github.com/liberusoftware/module-application/tree/v1.10.2"
             },
-            "time": "2026-12-15T16:25:38+00:00"
+            "time": "2026-11-21T18:19:59+00:00"
         },
         {
             "name": "liberusoftware/application-api",
@@ -8653,23 +8653,21 @@
         },
         {
             "name": "liberusoftware/audit-filament",
-            "version": "1.2.1",
+            "version": "1.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-audit-filament.git",
-                "reference": "e2f0657e70fd9f1584c039c7e4565ff7d60b5abb"
+                "reference": "123733dd2dbc3ea61a27b67b63c4c7471ede1c92"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-audit-filament/zipball/e2f0657e70fd9f1584c039c7e4565ff7d60b5abb",
-                "reference": "e2f0657e70fd9f1584c039c7e4565ff7d60b5abb",
+                "url": "https://api.github.com/repos/liberusoftware/module-audit-filament/zipball/123733dd2dbc3ea61a27b67b63c4c7471ede1c92",
+                "reference": "123733dd2dbc3ea61a27b67b63c4c7471ede1c92",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.11.0",
                 "liberusoftware/audit": "^1.0",
-                "liberusoftware/import-export-filament": "^1.0",
-                "liberusoftware/organizations-teams-filament": "^1.0",
                 "php": "^8.5"
             },
             "require-dev": {
@@ -8697,9 +8695,9 @@
             "description": "Audit filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-audit-filament/issues",
-                "source": "https://github.com/liberusoftware/module-audit-filament/tree/v1.2.1"
+                "source": "https://github.com/liberusoftware/module-audit-filament/tree/v1.1.3"
             },
-            "time": "2026-12-15T16:24:41+00:00"
+            "time": "2026-11-25T13:27:18+00:00"
         },
         {
             "name": "liberusoftware/audit-livewire",
@@ -9598,16 +9596,16 @@
         },
         {
             "name": "liberusoftware/identity-core",
-            "version": "1.9.2",
+            "version": "1.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-identity-core.git",
-                "reference": "061922c090d2a56f3b373ecdda4f8b357853cf86"
+                "reference": "86fa8c71b7a03eed209d42f0761564d3428ee3b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-identity-core/zipball/061922c090d2a56f3b373ecdda4f8b357853cf86",
-                "reference": "061922c090d2a56f3b373ecdda4f8b357853cf86",
+                "url": "https://api.github.com/repos/liberusoftware/module-identity-core/zipball/86fa8c71b7a03eed209d42f0761564d3428ee3b3",
+                "reference": "86fa8c71b7a03eed209d42f0761564d3428ee3b3",
                 "shasum": ""
             },
             "require": {
@@ -9637,9 +9635,9 @@
             "description": "Provider-neutral identity policy, normalization, and versioned security events.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-identity-core/issues",
-                "source": "https://github.com/liberusoftware/module-identity-core/tree/v1.9.2"
+                "source": "https://github.com/liberusoftware/module-identity-core/tree/v1.9.1"
             },
-            "time": "2026-12-15T15:14:23+00:00"
+            "time": "2026-11-27T07:16:20+00:00"
         },
         {
             "name": "liberusoftware/identity-core-api",
@@ -9692,22 +9690,21 @@
         },
         {
             "name": "liberusoftware/identity-core-filament",
-            "version": "1.8.3",
+            "version": "1.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-identity-core-filament.git",
-                "reference": "c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63"
+                "reference": "4b1cd32a207d3b1c267f236eef87139d3fb700e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-identity-core-filament/zipball/c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63",
-                "reference": "c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63",
+                "url": "https://api.github.com/repos/liberusoftware/module-identity-core-filament/zipball/4b1cd32a207d3b1c267f236eef87139d3fb700e4",
+                "reference": "4b1cd32a207d3b1c267f236eef87139d3fb700e4",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.11.0",
                 "liberusoftware/roles-permissions": "^1.0",
-                "livewire/livewire": "^4.4.8",
                 "php": "^8.5"
             },
             "require-dev": {
@@ -9732,9 +9729,9 @@
             "description": "Filament administration adapter for the configured Liberu identity model.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-identity-core-filament/issues",
-                "source": "https://github.com/liberusoftware/module-identity-core-filament/tree/v1.8.3"
+                "source": "https://github.com/liberusoftware/module-identity-core-filament/tree/v1.8.1"
             },
-            "time": "2026-12-16T03:31:44+00:00"
+            "time": "2026-11-27T07:16:25+00:00"
         },
         {
             "name": "liberusoftware/identity-core-livewire",
@@ -9786,11 +9783,11 @@
         },
         {
             "name": "liberusoftware/identity-socialstream",
-            "version": "1.11.2",
+            "version": "1.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-identity-socialstream.git",
-                "reference": "865b7ef38ffa32eae571b32313a3fa3c94fc2a6b"
+                "reference": "196631721980b20ee296b997ab8dfaed790858ae"
             },
             "require": {
                 "bursteri/socialstream": "^7.0.0",
@@ -9830,20 +9827,20 @@
                 "MIT"
             ],
             "description": "Socialstream/Socialite identity-linking provider adapter.",
-            "time": "2026-12-16T19:06:52+00:00"
+            "time": "2026-12-14T11:48:54+00:00"
         },
         {
             "name": "liberusoftware/import-export",
-            "version": "1.5.6",
+            "version": "1.5.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-import-export.git",
-                "reference": "2f9947aae95d869e2da30b34a73152eb2c51d5c0"
+                "reference": "115539477f0b0eaaf39639e0032df9ccca294f1b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-import-export/zipball/2f9947aae95d869e2da30b34a73152eb2c51d5c0",
-                "reference": "2f9947aae95d869e2da30b34a73152eb2c51d5c0",
+                "url": "https://api.github.com/repos/liberusoftware/module-import-export/zipball/115539477f0b0eaaf39639e0032df9ccca294f1b",
+                "reference": "115539477f0b0eaaf39639e0032df9ccca294f1b",
                 "shasum": ""
             },
             "require": {
@@ -9874,9 +9871,9 @@
             "description": "Versioned transfer schemas, mapping, dry runs, validation, queued progress, reports, and retention.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-import-export/issues",
-                "source": "https://github.com/liberusoftware/module-import-export/tree/v1.5.6"
+                "source": "https://github.com/liberusoftware/module-import-export/tree/v1.5.4"
             },
-            "time": "2026-12-16T18:48:14+00:00"
+            "time": "2026-11-25T13:24:54+00:00"
         },
         {
             "name": "liberusoftware/import-export-api",
@@ -9929,16 +9926,16 @@
         },
         {
             "name": "liberusoftware/import-export-filament",
-            "version": "1.0.8",
+            "version": "1.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-import-export-filament.git",
-                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c"
+                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
-                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
+                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
+                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
                 "shasum": ""
             },
             "require": {
@@ -9971,9 +9968,9 @@
             "description": "Import and Export filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-import-export-filament/issues",
-                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.8"
+                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.7"
             },
-            "time": "2026-12-14T12:40:20+00:00"
+            "time": "2026-11-25T13:28:28+00:00"
         },
         {
             "name": "liberusoftware/import-export-livewire",
@@ -10025,11 +10022,11 @@
         },
         {
             "name": "liberusoftware/integrations",
-            "version": "1.15.3",
+            "version": "1.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-integrations.git",
-                "reference": "fd397615f6c1eb9afd39b2be05970904c7410fa6"
+                "reference": "7ea54c002c0e2f957b38d6907fee3ac7b4ad1fef"
             },
             "require": {
                 "illuminate/database": "^13.38.0",
@@ -10039,9 +10036,6 @@
                 "php": "^8.5"
             },
             "require-dev": {
-                "filament/filament": "^5.11",
-                "laravel/socialite": "^5.16",
-                "liberusoftware/identity-socialstream": "^1.0",
                 "liberusoftware/package-testbench": "^1.5",
                 "pestphp/pest": "^5.3.3"
             },
@@ -10070,7 +10064,7 @@
                 "MIT"
             ],
             "description": "Provider adapter registry and protected connection lifecycle.",
-            "time": "2026-12-16T18:48:18+00:00"
+            "time": "2026-11-28T02:49:21+00:00"
         },
         {
             "name": "liberusoftware/integrations-api",
@@ -10219,16 +10213,16 @@
         },
         {
             "name": "liberusoftware/jetstream-bridge",
-            "version": "1.5.3",
+            "version": "1.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-jetstream-bridge.git",
-                "reference": "dbeeab9c1de54474767b273285a6523c4e7ccb66"
+                "reference": "d2f3be5646f87e4de202b479ba656f838e0b37da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-jetstream-bridge/zipball/dbeeab9c1de54474767b273285a6523c4e7ccb66",
-                "reference": "dbeeab9c1de54474767b273285a6523c4e7ccb66",
+                "url": "https://api.github.com/repos/liberusoftware/module-jetstream-bridge/zipball/d2f3be5646f87e4de202b479ba656f838e0b37da",
+                "reference": "d2f3be5646f87e4de202b479ba656f838e0b37da",
                 "shasum": ""
             },
             "require": {
@@ -10261,9 +10255,9 @@
             "description": "Fortify and Jetstream-compatible action adapters for Liberu identity capabilities.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-jetstream-bridge/issues",
-                "source": "https://github.com/liberusoftware/module-jetstream-bridge/tree/v1.5.3"
+                "source": "https://github.com/liberusoftware/module-jetstream-bridge/tree/v1.5.1"
             },
-            "time": "2026-12-16T03:31:47+00:00"
+            "time": "2026-11-27T07:16:40+00:00"
         },
         {
             "name": "liberusoftware/jetstream-bridge-api",
@@ -10689,11 +10683,11 @@
         },
         {
             "name": "liberusoftware/module-manager",
-            "version": "1.10.5",
+            "version": "1.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-manager.git",
-                "reference": "124a79ac695c8ab46f8bf772454bfffc06c992f7"
+                "reference": "8451fdf2eb0764c1d3ae341945a2a8f5592df9af"
             },
             "require": {
                 "composer/semver": "^3.5.2",
@@ -10725,16 +10719,13 @@
             "scripts": {
                 "test": [
                     "pest"
-                ],
-                "test:coverage": [
-                    "pest --coverage --min=100"
                 ]
             },
             "license": [
                 "MIT"
             ],
             "description": "Deterministic manifest discovery and runtime enablement for Liberu modules.",
-            "time": "2026-12-15T15:16:34+00:00"
+            "time": "2026-11-22T12:02:29+00:00"
         },
         {
             "name": "liberusoftware/module-manager-api",
@@ -10882,16 +10873,16 @@
         },
         {
             "name": "liberusoftware/notifications",
-            "version": "1.5.5",
+            "version": "1.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-notifications.git",
-                "reference": "7d77949e32ff77e734ece1f7d760d78eb3f852c4"
+                "reference": "682509961c7f9cc94c86fd19081e18fa0fa9cda0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-notifications/zipball/7d77949e32ff77e734ece1f7d760d78eb3f852c4",
-                "reference": "7d77949e32ff77e734ece1f7d760d78eb3f852c4",
+                "url": "https://api.github.com/repos/liberusoftware/module-notifications/zipball/682509961c7f9cc94c86fd19081e18fa0fa9cda0",
+                "reference": "682509961c7f9cc94c86fd19081e18fa0fa9cda0",
                 "shasum": ""
             },
             "require": {
@@ -10922,9 +10913,9 @@
             "description": "Localized notification preferences, channel policy, inbox delivery state, and quiet hours.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-notifications/issues",
-                "source": "https://github.com/liberusoftware/module-notifications/tree/v1.5.5"
+                "source": "https://github.com/liberusoftware/module-notifications/tree/v1.5.2"
             },
-            "time": "2026-12-16T18:49:53+00:00"
+            "time": "2026-11-25T14:30:33+00:00"
         },
         {
             "name": "liberusoftware/notifications-api",
@@ -11265,11 +11256,11 @@
         },
         {
             "name": "liberusoftware/organizations-teams",
-            "version": "1.16.1",
+            "version": "1.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-organizations-teams.git",
-                "reference": "210da4ef638f3b2c9bd3fe11748906afa4cc686a"
+                "reference": "57a023aa99cf0b5aca1b124684407a76e8bd48b8"
             },
             "require": {
                 "laravel/jetstream": "^5.5.3",
@@ -11309,7 +11300,7 @@
                 "MIT"
             ],
             "description": "Organization, team, membership, invitation, ownership, and context foundation.",
-            "time": "2026-12-16T18:46:31+00:00"
+            "time": "2026-11-26T12:11:33+00:00"
         },
         {
             "name": "liberusoftware/organizations-teams-api",
@@ -11457,16 +11448,16 @@
         },
         {
             "name": "liberusoftware/profiles",
-            "version": "1.6.5",
+            "version": "1.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-profiles.git",
-                "reference": "bcddd7c5fa6326a1c8885edc5cf471c879bfba0c"
+                "reference": "68ca1997d7ee6e76d40c834adcee3fa70384714b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-profiles/zipball/bcddd7c5fa6326a1c8885edc5cf471c879bfba0c",
-                "reference": "bcddd7c5fa6326a1c8885edc5cf471c879bfba0c",
+                "url": "https://api.github.com/repos/liberusoftware/module-profiles/zipball/68ca1997d7ee6e76d40c834adcee3fa70384714b",
+                "reference": "68ca1997d7ee6e76d40c834adcee3fa70384714b",
                 "shasum": ""
             },
             "require": {
@@ -11497,9 +11488,9 @@
             "description": "Controlled profile updates and user presentation preferences.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-profiles/issues",
-                "source": "https://github.com/liberusoftware/module-profiles/tree/v1.6.5"
+                "source": "https://github.com/liberusoftware/module-profiles/tree/v1.6.3"
             },
-            "time": "2026-12-16T03:31:50+00:00"
+            "time": "2026-11-25T14:30:49+00:00"
         },
         {
             "name": "liberusoftware/profiles-api",
@@ -14744,16 +14735,16 @@
         },
         {
             "name": "liberusoftware/real-estate-valuations-filament",
-            "version": "1.0.3",
+            "version": "1.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-real-estate-valuations-filament.git",
-                "reference": "88b9bec88c876d52e5156a11599d633804f4d6ac"
+                "reference": "af09c020ccf2a2f915e570ac9f453154cf90d9e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-real-estate-valuations-filament/zipball/88b9bec88c876d52e5156a11599d633804f4d6ac",
-                "reference": "88b9bec88c876d52e5156a11599d633804f4d6ac",
+                "url": "https://api.github.com/repos/liberusoftware/module-real-estate-valuations-filament/zipball/af09c020ccf2a2f915e570ac9f453154cf90d9e0",
+                "reference": "af09c020ccf2a2f915e570ac9f453154cf90d9e0",
                 "shasum": ""
             },
             "require": {
@@ -14782,9 +14773,9 @@
             "description": "Filament 5 adapter for real-estate valuations.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-real-estate-valuations-filament/issues",
-                "source": "https://github.com/liberusoftware/module-real-estate-valuations-filament/tree/v1.0.3"
+                "source": "https://github.com/liberusoftware/module-real-estate-valuations-filament/tree/v1.0.2"
             },
-            "time": "2026-12-15T15:57:20+00:00"
+            "time": "2026-11-14T14:31:08+00:00"
         },
         {
             "name": "liberusoftware/real-estate-valuations-livewire",
@@ -14930,16 +14921,16 @@
         },
         {
             "name": "liberusoftware/real-estate-viewings-filament",
-            "version": "1.0.3",
+            "version": "1.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-real-estate-viewings-filament.git",
-                "reference": "0f6ade4f1fa790da915665b4eeb274d7a147b607"
+                "reference": "0da9a6cd0c8bc80629d209257ca5bcea9e6fc219"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-real-estate-viewings-filament/zipball/0f6ade4f1fa790da915665b4eeb274d7a147b607",
-                "reference": "0f6ade4f1fa790da915665b4eeb274d7a147b607",
+                "url": "https://api.github.com/repos/liberusoftware/module-real-estate-viewings-filament/zipball/0da9a6cd0c8bc80629d209257ca5bcea9e6fc219",
+                "reference": "0da9a6cd0c8bc80629d209257ca5bcea9e6fc219",
                 "shasum": ""
             },
             "require": {
@@ -14968,9 +14959,9 @@
             "description": "Filament 5 adapter for real-estate viewings.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-real-estate-viewings-filament/issues",
-                "source": "https://github.com/liberusoftware/module-real-estate-viewings-filament/tree/v1.0.3"
+                "source": "https://github.com/liberusoftware/module-real-estate-viewings-filament/tree/v1.0.2"
             },
-            "time": "2026-12-15T15:57:25+00:00"
+            "time": "2026-11-14T14:31:08+00:00"
         },
         {
             "name": "liberusoftware/real-estate-viewings-livewire",
@@ -15357,11 +15348,11 @@
         },
         {
             "name": "liberusoftware/roles-permissions",
-            "version": "1.10.3",
+            "version": "1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-roles-permissions.git",
-                "reference": "a236af8535752bf1c699d5635aa89717625ffdb6"
+                "reference": "b48c691249723dc6ea1b153b8773e627eb507662"
             },
             "require": {
                 "liberusoftware/module-manager": "^1.0",
@@ -15397,7 +15388,7 @@
                 "MIT"
             ],
             "description": "Contextual roles, permissions, policies, and authorization safeguards.",
-            "time": "2026-12-16T18:49:59+00:00"
+            "time": "2026-11-25T18:16:13+00:00"
         },
         {
             "name": "liberusoftware/roles-permissions-api",
@@ -15740,16 +15731,16 @@
         },
         {
             "name": "liberusoftware/search",
-            "version": "1.9.2",
+            "version": "1.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-search.git",
-                "reference": "bac2fb5d939d117177c9ecf12c8b0beae9ef8755"
+                "reference": "f9c408c21d06f8b8fdc373eb1740f72a859a5c4e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-search/zipball/bac2fb5d939d117177c9ecf12c8b0beae9ef8755",
-                "reference": "bac2fb5d939d117177c9ecf12c8b0beae9ef8755",
+                "url": "https://api.github.com/repos/liberusoftware/module-search/zipball/f9c408c21d06f8b8fdc373eb1740f72a859a5c4e",
+                "reference": "f9c408c21d06f8b8fdc373eb1740f72a859a5c4e",
                 "shasum": ""
             },
             "require": {
@@ -15781,28 +15772,27 @@
             "description": "Provider-neutral authorized search contracts and local Eloquent driver.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-search/issues",
-                "source": "https://github.com/liberusoftware/module-search/tree/v1.9.2"
+                "source": "https://github.com/liberusoftware/module-search/tree/v1.9.1"
             },
-            "time": "2026-12-15T15:15:58+00:00"
+            "time": "2026-11-27T07:17:32+00:00"
         },
         {
             "name": "liberusoftware/search-api",
-            "version": "1.6.4",
+            "version": "1.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-search-api.git",
-                "reference": "fc798e79d9bd8ed88f543019fd35a04c4307f25c"
+                "reference": "31898a7b19ad8ca8f5c5db8f43b88ad8167aa80f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-search-api/zipball/fc798e79d9bd8ed88f543019fd35a04c4307f25c",
-                "reference": "fc798e79d9bd8ed88f543019fd35a04c4307f25c",
+                "url": "https://api.github.com/repos/liberusoftware/module-search-api/zipball/31898a7b19ad8ca8f5c5db8f43b88ad8167aa80f",
+                "reference": "31898a7b19ad8ca8f5c5db8f43b88ad8167aa80f",
                 "shasum": ""
             },
             "require": {
                 "illuminate/http": "^13.38.0",
                 "illuminate/routing": "^13.38.0",
-                "laravel/sanctum": "^4.3.3",
                 "liberusoftware/search": "^1.0",
                 "php": "^8.5"
             },
@@ -15828,9 +15818,9 @@
             "description": "HTTP API presentation adapter for Liberu Search.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-search-api/issues",
-                "source": "https://github.com/liberusoftware/module-search-api/tree/v1.6.4"
+                "source": "https://github.com/liberusoftware/module-search-api/tree/v1.6.2"
             },
-            "time": "2026-12-16T03:31:53+00:00"
+            "time": "2026-11-25T14:31:06+00:00"
         },
         {
             "name": "liberusoftware/search-filament",
@@ -16024,22 +16014,21 @@
         },
         {
             "name": "liberusoftware/sessions-devices-filament",
-            "version": "1.6.7",
+            "version": "1.6.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-sessions-devices-filament.git",
-                "reference": "efc9975735d659864872467bf64b722d3091f2c6"
+                "reference": "5ae3d684fdf845ed992ee9035290ce217cc1e926"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-sessions-devices-filament/zipball/efc9975735d659864872467bf64b722d3091f2c6",
-                "reference": "efc9975735d659864872467bf64b722d3091f2c6",
+                "url": "https://api.github.com/repos/liberusoftware/module-sessions-devices-filament/zipball/5ae3d684fdf845ed992ee9035290ce217cc1e926",
+                "reference": "5ae3d684fdf845ed992ee9035290ce217cc1e926",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.11.0",
                 "liberusoftware/sessions-devices": "^1.0",
-                "livewire/livewire": "^4.4.8",
                 "php": "^8.5"
             },
             "require-dev": {
@@ -16064,9 +16053,9 @@
             "description": "Filament account-security presentation adapter for Liberu Sessions and Devices.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-sessions-devices-filament/issues",
-                "source": "https://github.com/liberusoftware/module-sessions-devices-filament/tree/v1.6.7"
+                "source": "https://github.com/liberusoftware/module-sessions-devices-filament/tree/v1.6.5"
             },
-            "time": "2026-12-16T03:31:56+00:00"
+            "time": "2026-11-27T00:36:19+00:00"
         },
         {
             "name": "liberusoftware/sessions-devices-livewire",
@@ -16310,16 +16299,16 @@
         },
         {
             "name": "liberusoftware/tenancy",
-            "version": "1.3.3",
+            "version": "1.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-tenancy.git",
-                "reference": "5831a9613c3de9198d8d3ecad42156a6cd122725"
+                "reference": "4807f3e7a00aeb447c67993ed46598475de2cc9e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-tenancy/zipball/5831a9613c3de9198d8d3ecad42156a6cd122725",
-                "reference": "5831a9613c3de9198d8d3ecad42156a6cd122725",
+                "url": "https://api.github.com/repos/liberusoftware/module-tenancy/zipball/4807f3e7a00aeb447c67993ed46598475de2cc9e",
+                "reference": "4807f3e7a00aeb447c67993ed46598475de2cc9e",
                 "shasum": ""
             },
             "require": {
@@ -16357,9 +16346,9 @@
             "description": "Shared Filament and Jetstream team tenancy with scoped runtime context and Eloquent isolation.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-tenancy/issues",
-                "source": "https://github.com/liberusoftware/module-tenancy/tree/v1.3.3"
+                "source": "https://github.com/liberusoftware/module-tenancy/tree/v1.3.1"
             },
-            "time": "2026-12-16T03:30:09+00:00"
+            "time": "2026-11-27T07:15:31+00:00"
         },
         {
             "name": "liberusoftware/theme-base",
@@ -16642,11 +16631,11 @@
         },
         {
             "name": "liberusoftware/theme-support-livewire",
-            "version": "1.7.2",
+            "version": "1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-theme-support-livewire.git",
-                "reference": "a63c74c39aadf0739a5bb7d618729abbbaf08930"
+                "reference": "5489f3c39ce212abcec9f9b2ad83171074ee2df0"
             },
             "require": {
                 "liberusoftware/theme-support": "^1.0",
@@ -16684,7 +16673,7 @@
                 "MIT"
             ],
             "description": "Livewire theme-switching presentation adapter for Liberu Theme Support.",
-            "time": "2026-12-15T15:34:15+00:00"
+            "time": "2026-11-25T18:23:00+00:00"
         },
         {
             "name": "liberusoftware/two-factor-authentication",
@@ -16878,16 +16867,16 @@
         },
         {
             "name": "liberusoftware/users-roles",
-            "version": "1.1.3",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-users-roles.git",
-                "reference": "c562d4b53d35bfe850bcd4c05d1c0ea655cfbdd9"
+                "reference": "6040ce61d58f32c5879adf7fd8b90beaead73264"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-users-roles/zipball/c562d4b53d35bfe850bcd4c05d1c0ea655cfbdd9",
-                "reference": "c562d4b53d35bfe850bcd4c05d1c0ea655cfbdd9",
+                "url": "https://api.github.com/repos/liberusoftware/module-users-roles/zipball/6040ce61d58f32c5879adf7fd8b90beaead73264",
+                "reference": "6040ce61d58f32c5879adf7fd8b90beaead73264",
                 "shasum": ""
             },
             "require": {
@@ -16906,6 +16895,11 @@
             "extra": {
                 "liberu": {
                     "name": "users-roles"
+                },
+                "laravel": {
+                    "providers": [
+                        "Liberu\\Foundation\\UsersRoles\\UsersRolesServiceProvider"
+                    ]
                 }
             },
             "autoload": {
@@ -16920,9 +16914,9 @@
             "description": "Shared users, role lookup, user policies, and user factories.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-users-roles/issues",
-                "source": "https://github.com/liberusoftware/module-users-roles/tree/v1.1.3"
+                "source": "https://github.com/liberusoftware/module-users-roles/tree/v1.1.1"
             },
-            "time": "2026-12-16T03:30:21+00:00"
+            "time": "2026-11-27T07:17:45+00:00"
         },
         {
             "name": "liberusoftware/webhooks",
