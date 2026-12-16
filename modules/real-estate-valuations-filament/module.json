@@ -3,7 +3,7 @@
   "name": "real-estate-valuations-filament",
   "display_name": "Real Estate Valuations Filament",
   "description": "Filament resource for team-scoped valuation workflows and estimates.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "presentation",
   "provider": "Liberu\\RealEstate\\ValuationsFilament\\ValuationsFilamentServiceProvider",
   "requires": {

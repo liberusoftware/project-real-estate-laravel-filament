@@ -6,19 +6,15 @@ namespace Liberu\Foundation\AnalyticsCoreLivewire\Widgets;
 
 use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
-use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\View as ViewFacade;
+use Liberu\Analytics\Core\Models\DashboardWidget;
 use Livewire\Component;
 
 class Tasks extends Component
 {
-    public Model $widget;
+    public DashboardWidget $widget;
 
     public function render(): Factory|View
     {
-        /** @var view-string $view */
-        $view = 'livewire.widgets.tasks';
-
-        return ViewFacade::make($view);
+        return view('livewire.widgets.tasks');
     }
 }
