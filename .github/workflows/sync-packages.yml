@@ -44,7 +44,7 @@ jobs:
       - name: Find the last successful sync
         id: baseline
         env:
-          GH_TOKEN: ${{ secrets.MODULE_SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           before=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sync-packages.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // ""')
           echo "before=$before" >> "$GITHUB_OUTPUT"
