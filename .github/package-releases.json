@@ -57,11 +57,11 @@
   },
   "liberusoftware/analytics-core-livewire": {
     "path": "modules/analytics-core-livewire",
-    "reference": "2c15ded07b73f28c252b8301a57814669e380174",
+    "reference": "f7e25279819e58f511048d2b6f7046ac49c76dc4",
     "repository": "https://github.com/liberusoftware/module-analytics-core-livewire",
-    "source_signature": "2a2c64b2327a357ee23bf067d5ae5fd6f4b6e3dbe23bc310f5e6e99bd54d55b0",
-    "source_tree": "0f78efcfcaf45b80fb141ff3962d741dd37f6ef6",
-    "version": "1.0.6"
+    "source_signature": "dd127d0dbfbc7f5d88439502c4c7eb725240d1499372135bf5696c6d4ad74df4",
+    "source_tree": "48f52485112ad31b7338c7778338a4912548dbe4",
+    "version": "1.0.7"
   },
   "liberusoftware/analytics-google": {
     "path": "modules/analytics-google",
