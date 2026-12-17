@@ -3,7 +3,7 @@
   "name": "real-estate-viewings-filament",
   "display_name": "Real Estate Viewings Filament",
   "description": "Filament resource for team-scoped viewings.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "presentation",
   "provider": "Liberu\\RealEstate\\ViewingsFilament\\ViewingsFilamentServiceProvider",
   "requires": {
