@@ -6,7 +6,7 @@
 
 [![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)](https://www.php.net/) [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/) [![Filament](https://img.shields.io/badge/Filament-5-FDAE4B)](https://filamentphp.com/) [![Livewire](https://img.shields.io/badge/Livewire-4-FB70A9)](https://livewire.laravel.com/)
 
-[![Install](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/install.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/install.yml) [![Tests](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/tests.yml) [![Docker](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/docker.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-filament/actions/workflows/docker.yml) [![Coverage](https://codecov.io/gh/liberusoftware/project-real-estate-laravel-filament/graph/badge.svg)](https://codecov.io/gh/liberusoftware/project-real-estate-laravel-filament) [![Latest release](https://img.shields.io/github/v/release/liberusoftware/project-real-estate-laravel-filament?sort=semver)](https://github.com/liberusoftware/project-real-estate-laravel-filament/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
+[![Install](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/install.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/install.yml) [![Tests](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/tests.yml) [![Docker](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/docker.yml/badge.svg?branch=main)](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/actions/workflows/docker.yml) [![Coverage](https://codecov.io/gh/liberusoftware/project-real-estate-laravel-php-filament/graph/badge.svg)](https://codecov.io/gh/liberusoftware/project-real-estate-laravel-php-filament) [![Latest release](https://img.shields.io/github/v/release/liberusoftware/project-real-estate-laravel-php-filament?sort=semver)](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 
 Liberu Real Estate is the deployable host application for a property business. It combines independently released domain, API, Filament, Livewire, and theme packages while keeping tenancy, teams, authentication, configuration, and application composition in one reliable host.
 
@@ -34,7 +34,7 @@ Liberu Real Estate is the deployable host application for a property business. I
 ## Quick start
 
 ```bash
-git clone https://github.com/liberusoftware/project-real-estate-laravel-filament.git
+git clone https://github.com/liberusoftware/project-real-estate-laravel-php-filament.git
 cd real-estate-laravel
 composer install
 cp .env.example .env
@@ -116,7 +116,7 @@ Focused, tested pull requests are welcome. Keep domain behavior in modules, pres
 
 ## Contributors
 
-Thank you to everyone who helps improve Liberu Real Estate. [View the contributors graph](https://github.com/liberusoftware/project-real-estate-laravel-filament/graphs/contributors).
+Thank you to everyone who helps improve Liberu Real Estate. [View the contributors graph](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/graphs/contributors).
 
 
 ### Automatic module and theme publishing
@@ -174,21 +174,21 @@ This repository hosts **Real Estate with Laravel and Filament**. Listings, sales
 
 | Project | Scope |
 | --- | --- |
-| [Boilerplate](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | Shared application foundation and module composition |
-| [Accounting ERP](https://github.com/liberusoftware/project-accounting-erp-laravel-filament) | Ledgers, tax, reporting and finance workflows |
-| [Automation](https://github.com/liberusoftware/project-automation-laravel-filament) | AI gateways, approvals, rules and integrations |
-| [Billing](https://github.com/liberusoftware/project-billing-laravel-filament) | Subscriptions, pricing, payments and provisioning |
-| [Browser Game](https://github.com/liberusoftware/project-browser-game-laravel-filament) | Game worlds, players and community workflows |
-| [CMS](https://github.com/liberusoftware/project-cms-laravel-filament) | Content authoring, publishing and delivery |
-| [Control Panel](https://github.com/liberusoftware/project-control-panel-laravel-filament) | Infrastructure and hosting operations |
-| [CRM](https://github.com/liberusoftware/project-crm-laravel-filament) | Relationships, sales pipelines and customer service |
-| [Ecommerce](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | Catalogs, checkout, orders and fulfillment |
-| [Enterprise SAP](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | Enterprise workspace and cross-product orchestration |
-| [Genealogy](https://github.com/liberusoftware/project-genealogy-laravel-filament) | Family trees, research, evidence and collaboration |
-| [Liberu Platform](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | Official sites, staff applications and platform composition |
-| [Maintenance](https://github.com/liberusoftware/project-maintenance-laravel-filament) | Assets, work orders, schedules and field operations |
-| [Music DAW](https://github.com/liberusoftware/project-music-daw-laravel-filament) | Composition, recording, sequencing and audio production |
-| [Social Network](https://github.com/liberusoftware/project-social-network-laravel-filament) | Profiles, feeds, communities and moderation |
+| [Boilerplate](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | Shared application foundation and module composition |
+| [Accounting ERP](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament) | Ledgers, tax, reporting and finance workflows |
+| [Automation](https://github.com/liberusoftware/project-automation-laravel-php-filament) | AI gateways, approvals, rules and integrations |
+| [Billing](https://github.com/liberusoftware/project-billing-laravel-php-filament) | Subscriptions, pricing, payments and provisioning |
+| [Browser Game](https://github.com/liberusoftware/project-browser-game-laravel-php-filament) | Game worlds, players and community workflows |
+| [CMS](https://github.com/liberusoftware/project-cms-laravel-php-filament) | Content authoring, publishing and delivery |
+| [Control Panel](https://github.com/liberusoftware/project-control-panel-laravel-php-filament) | Infrastructure and hosting operations |
+| [CRM](https://github.com/liberusoftware/project-crm-laravel-php-filament) | Relationships, sales pipelines and customer service |
+| [Ecommerce](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | Catalogs, checkout, orders and fulfillment |
+| [Enterprise SAP](https://github.com/liberusoftware/project-enterprise-sap-laravel-php-filament) | Enterprise workspace and cross-product orchestration |
+| [Genealogy](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | Family trees, research, evidence and collaboration |
+| [Liberu Platform](https://github.com/liberusoftware/project-liberu-official-laravel-php-filament) | Official sites, staff applications and platform composition |
+| [Maintenance](https://github.com/liberusoftware/project-maintenance-laravel-php-filament) | Assets, work orders, schedules and field operations |
+| [Music DAW](https://github.com/liberusoftware/project-music-daw-laravel-php-filament) | Composition, recording, sequencing and audio production |
+| [Social Network](https://github.com/liberusoftware/project-social-network-laravel-php-filament) | Profiles, feeds, communities and moderation |
 
 ### Other presentations for Real Estate
 

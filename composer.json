@@ -310,10 +310,10 @@
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
-    "homepage": "https://github.com/liberusoftware/project-real-estate-laravel-filament",
+    "homepage": "https://github.com/liberusoftware/project-real-estate-laravel-php-filament",
     "support": {
-        "issues": "https://github.com/liberusoftware/project-real-estate-laravel-filament/issues",
-        "source": "https://github.com/liberusoftware/project-real-estate-laravel-filament"
+        "issues": "https://github.com/liberusoftware/project-real-estate-laravel-php-filament/issues",
+        "source": "https://github.com/liberusoftware/project-real-estate-laravel-php-filament"
     },
     "repositories": [
         {
